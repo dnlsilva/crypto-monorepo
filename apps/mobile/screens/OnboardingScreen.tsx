@@ -177,7 +177,6 @@ const styles = StyleSheet.create({
     fontSize: 16,
     color: '#666',
     textAlign: 'center',
-    lineHeight: 24,
   },
   features: {
     marginBottom: 50,
@@ -204,7 +203,6 @@ const styles = StyleSheet.create({
   featureDescription: {
     fontSize: 14,
     color: '#666',
-    lineHeight: 20,
   },
   actions: {
     marginBottom: 30,
@@ -273,6 +271,5 @@ const styles = StyleSheet.create({
   warningText: {
     fontSize: 12,
     color: '#856404',
-    lineHeight: 18,
   },
 });

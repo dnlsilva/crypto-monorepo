@@ -178,7 +178,6 @@ const styles = StyleSheet.create({
     fontSize: 14,
     color: '#666',
     marginBottom: 8,
-    lineHeight: 20,
   },
   errorContainer: {
     flex: 1,

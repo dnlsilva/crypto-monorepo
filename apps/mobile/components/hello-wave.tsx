@@ -5,7 +5,6 @@ export function HelloWave() {
     <Animated.Text
       style={{
         fontSize: 28,
-        lineHeight: 32,
         marginTop: -6,
         animationName: {
           '50%': { transform: [{ rotate: '25deg' }] },

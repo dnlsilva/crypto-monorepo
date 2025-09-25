@@ -506,7 +506,6 @@ const styles = StyleSheet.create({
   instructionItem: {
     fontSize: 14,
     color: '#1976D2',
-    lineHeight: 20,
   },
   securityNotice: {
     backgroundColor: '#FFF3CD',
@@ -526,6 +525,5 @@ const styles = StyleSheet.create({
   securityText: {
     fontSize: 12,
     color: '#856404',
-    lineHeight: 18,
   },
 });

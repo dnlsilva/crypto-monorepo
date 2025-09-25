@@ -592,6 +592,5 @@ const styles = StyleSheet.create({
   inputHint: {
     fontSize: 12,
     color: '#666',
-    lineHeight: 18,
   },
 });

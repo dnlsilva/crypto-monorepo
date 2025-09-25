@@ -18,6 +18,7 @@ const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 export function ThemeProvider({ children }: { children: ReactNode }) {
   const [isDark, setIsDark] = useState<boolean>(() => {
     const colorScheme = Appearance.getColorScheme();
+    console.log(colorScheme);
     return colorScheme === 'dark';
   });
 

@@ -2,28 +2,49 @@
  * Themed Text component
  */
 
-import React from 'react';
-import { Text as RNText, TextProps as RNTextProps, StyleSheet } from 'react-native';
-import { useTheme } from '../../contexts/ThemeContext';
+import React from "react";
+import {
+  Text as RNText,
+  TextProps as RNTextProps,
+  StyleSheet,
+} from "react-native";
+import { useTheme } from "../../contexts/ThemeContext";
 
 interface TextProps extends RNTextProps {
-  variant?: 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'body' | 'caption' | 'label';
-  color?: 'primary' | 'secondary' | 'tertiary' | 'inverse' | 'disabled' | 'success' | 'warning' | 'error';
-  weight?: 'normal' | 'medium' | 'semibold' | 'bold';
-  align?: 'left' | 'center' | 'right';
+  variant?:
+    | "h1"
+    | "h2"
+    | "h3"
+    | "h4"
+    | "h5"
+    | "h6"
+    | "body"
+    | "caption"
+    | "label";
+  color?:
+    | "primary"
+    | "secondary"
+    | "tertiary"
+    | "inverse"
+    | "disabled"
+    | "success"
+    | "warning"
+    | "error";
+  weight?: "normal" | "medium" | "semibold" | "bold";
+  align?: "left" | "center" | "right";
 }
 
-export function Text({ 
-  variant = 'body', 
-  color = 'primary', 
-  weight = 'normal',
-  align = 'left',
-  style, 
-  children, 
-  ...props 
+export function Text({
+  variant = "body",
+  color = "primary",
+  weight = "normal",
+  align = "left",
+  style,
+  children,
+  ...props
 }: TextProps) {
   const { theme } = useTheme();
-  
+
   const textStyle = [
     styles.base,
     getVariantStyle(variant, theme),
@@ -42,58 +63,49 @@ export function Text({
 
 function getVariantStyle(variant: string, theme: any) {
   switch (variant) {
-    case 'h1':
+    case "h1":
       return {
-        fontSize: theme.typography.fontSize['5xl'],
-        lineHeight: theme.typography.lineHeight.tight,
+        fontSize: theme.typography.fontSize["5xl"],
         fontWeight: theme.typography.fontWeight.bold,
       };
-    case 'h2':
+    case "h2":
       return {
-        fontSize: theme.typography.fontSize['4xl'],
-        lineHeight: theme.typography.lineHeight.tight,
+        fontSize: theme.typography.fontSize["4xl"],
         fontWeight: theme.typography.fontWeight.bold,
       };
-    case 'h3':
+    case "h3":
       return {
-        fontSize: theme.typography.fontSize['3xl'],
-        lineHeight: theme.typography.lineHeight.tight,
+        fontSize: theme.typography.fontSize["3xl"],
         fontWeight: theme.typography.fontWeight.bold,
       };
-    case 'h4':
+    case "h4":
       return {
-        fontSize: theme.typography.fontSize['2xl'],
-        lineHeight: theme.typography.lineHeight.normal,
+        fontSize: theme.typography.fontSize["2xl"],
         fontWeight: theme.typography.fontWeight.semibold,
       };
-    case 'h5':
+    case "h5":
       return {
         fontSize: theme.typography.fontSize.xl,
-        lineHeight: theme.typography.lineHeight.normal,
         fontWeight: theme.typography.fontWeight.semibold,
       };
-    case 'h6':
+    case "h6":
       return {
         fontSize: theme.typography.fontSize.lg,
-        lineHeight: theme.typography.lineHeight.normal,
         fontWeight: theme.typography.fontWeight.medium,
       };
-    case 'body':
+    case "body":
       return {
         fontSize: theme.typography.fontSize.base,
-        lineHeight: theme.typography.lineHeight.normal,
         fontWeight: theme.typography.fontWeight.normal,
       };
-    case 'caption':
+    case "caption":
       return {
         fontSize: theme.typography.fontSize.sm,
-        lineHeight: theme.typography.lineHeight.normal,
         fontWeight: theme.typography.fontWeight.normal,
       };
-    case 'label':
+    case "label":
       return {
         fontSize: theme.typography.fontSize.sm,
-        lineHeight: theme.typography.lineHeight.normal,
         fontWeight: theme.typography.fontWeight.medium,
       };
     default:
@@ -103,21 +115,21 @@ function getVariantStyle(variant: string, theme: any) {
 
 function getColorStyle(color: string, theme: any) {
   switch (color) {
-    case 'primary':
+    case "primary":
       return { color: theme.colors.text.primary };
-    case 'secondary':
+    case "secondary":
       return { color: theme.colors.text.secondary };
-    case 'tertiary':
+    case "tertiary":
       return { color: theme.colors.text.tertiary };
-    case 'inverse':
+    case "inverse":
       return { color: theme.colors.text.inverse };
-    case 'disabled':
+    case "disabled":
       return { color: theme.colors.text.disabled };
-    case 'success':
+    case "success":
       return { color: theme.colors.success[600] };
-    case 'warning':
+    case "warning":
       return { color: theme.colors.warning[600] };
-    case 'error':
+    case "error":
       return { color: theme.colors.error[600] };
     default:
       return { color: theme.colors.text.primary };
@@ -126,13 +138,13 @@ function getColorStyle(color: string, theme: any) {
 
 function getWeightStyle(weight: string, theme: any) {
   switch (weight) {
-    case 'normal':
+    case "normal":
       return { fontWeight: theme.typography.fontWeight.normal };
-    case 'medium':
+    case "medium":
       return { fontWeight: theme.typography.fontWeight.medium };
-    case 'semibold':
+    case "semibold":
       return { fontWeight: theme.typography.fontWeight.semibold };
-    case 'bold':
+    case "bold":
       return { fontWeight: theme.typography.fontWeight.bold };
     default:
       return { fontWeight: theme.typography.fontWeight.normal };
@@ -141,6 +153,6 @@ function getWeightStyle(weight: string, theme: any) {
 
 const styles = StyleSheet.create({
   base: {
-    fontFamily: 'System',
+    fontFamily: "System",
   },
 });

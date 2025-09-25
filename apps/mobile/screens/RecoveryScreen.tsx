@@ -236,7 +236,6 @@ const styles = StyleSheet.create({
   subtitle: {
     fontSize: 16,
     color: '#666',
-    lineHeight: 24,
   },
   inputSection: {
     marginBottom: 30,
@@ -372,7 +371,6 @@ const styles = StyleSheet.create({
   securityItem: {
     fontSize: 12,
     color: '#2E7D32',
-    lineHeight: 16,
   },
   helpSection: {
     backgroundColor: '#F8F9FA',
@@ -388,6 +386,5 @@ const styles = StyleSheet.create({
   helpText: {
     fontSize: 12,
     color: '#666',
-    lineHeight: 18,
   },
 });

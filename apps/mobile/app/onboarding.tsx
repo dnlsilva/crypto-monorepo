@@ -80,7 +80,6 @@ const styles = StyleSheet.create({
   },
   subtitle: {
     marginBottom: 32,
-    lineHeight: 24,
   },
   buttonContainer: {
     width: '100%',

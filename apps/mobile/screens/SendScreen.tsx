@@ -471,7 +471,6 @@ const styles = StyleSheet.create({
   warningText: {
     fontSize: 12,
     color: '#856404',
-    lineHeight: 18,
   },
   modalContainer: {
     flex: 1,
@@ -525,7 +524,6 @@ const styles = StyleSheet.create({
     color: '#666',
     textAlign: 'center',
     marginBottom: 30,
-    lineHeight: 24,
   },
   shareButton: {
     backgroundColor: '#007AFF',

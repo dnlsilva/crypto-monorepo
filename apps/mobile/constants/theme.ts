@@ -6,122 +6,122 @@
 export const colors = {
   // Primary colors
   primary: {
-    50: '#E6F4FE',
-    100: '#CCE9FD',
-    200: '#99D3FB',
-    300: '#66BDF9',
-    400: '#33A7F7',
-    500: '#007AFF', // Main primary color
-    600: '#0062CC',
-    700: '#004999',
-    800: '#003166',
-    900: '#001833',
+    50: "#E6F4FE",
+    100: "#CCE9FD",
+    200: "#99D3FB",
+    300: "#66BDF9",
+    400: "#33A7F7",
+    500: "#007AFF", // Main primary color
+    600: "#0062CC",
+    700: "#004999",
+    800: "#003166",
+    900: "#001833",
   },
-  
+
   // Secondary colors
   secondary: {
-    50: '#F0F9FF',
-    100: '#E0F2FE',
-    200: '#BAE6FD',
-    300: '#7DD3FC',
-    400: '#38BDF8',
-    500: '#0EA5E9',
-    600: '#0284C7',
-    700: '#0369A1',
-    800: '#075985',
-    900: '#0C4A6E',
+    50: "#F0F9FF",
+    100: "#E0F2FE",
+    200: "#BAE6FD",
+    300: "#7DD3FC",
+    400: "#38BDF8",
+    500: "#0EA5E9",
+    600: "#0284C7",
+    700: "#0369A1",
+    800: "#075985",
+    900: "#0C4A6E",
   },
-  
+
   // Neutral colors
   neutral: {
-    50: '#FAFAFA',
-    100: '#F5F5F5',
-    200: '#E5E5E5',
-    300: '#D4D4D4',
-    400: '#A3A3A3',
-    500: '#737373',
-    600: '#525252',
-    700: '#404040',
-    800: '#262626',
-    900: '#171717',
+    50: "#FAFAFA",
+    100: "#F5F5F5",
+    200: "#E5E5E5",
+    300: "#D4D4D4",
+    400: "#A3A3A3",
+    500: "#737373",
+    600: "#525252",
+    700: "#404040",
+    800: "#262626",
+    900: "#171717",
   },
-  
+
   // Semantic colors
   success: {
-    50: '#F0FDF4',
-    100: '#DCFCE7',
-    200: '#BBF7D0',
-    300: '#86EFAC',
-    400: '#4ADE80',
-    500: '#22C55E',
-    600: '#16A34A',
-    700: '#15803D',
-    800: '#166534',
-    900: '#14532D',
+    50: "#F0FDF4",
+    100: "#DCFCE7",
+    200: "#BBF7D0",
+    300: "#86EFAC",
+    400: "#4ADE80",
+    500: "#22C55E",
+    600: "#16A34A",
+    700: "#15803D",
+    800: "#166534",
+    900: "#14532D",
   },
-  
+
   warning: {
-    50: '#FFFBEB',
-    100: '#FEF3C7',
-    200: '#FDE68A',
-    300: '#FCD34D',
-    400: '#FBBF24',
-    500: '#F59E0B',
-    600: '#D97706',
-    700: '#B45309',
-    800: '#92400E',
-    900: '#78350F',
+    50: "#FFFBEB",
+    100: "#FEF3C7",
+    200: "#FDE68A",
+    300: "#FCD34D",
+    400: "#FBBF24",
+    500: "#F59E0B",
+    600: "#D97706",
+    700: "#B45309",
+    800: "#92400E",
+    900: "#78350F",
   },
-  
+
   error: {
-    50: '#FEF2F2',
-    100: '#FEE2E2',
-    200: '#FECACA',
-    300: '#FCA5A5',
-    400: '#F87171',
-    500: '#EF4444',
-    600: '#DC2626',
-    700: '#B91C1C',
-    800: '#991B1B',
-    900: '#7F1D1D',
+    50: "#FEF2F2",
+    100: "#FEE2E2",
+    200: "#FECACA",
+    300: "#FCA5A5",
+    400: "#F87171",
+    500: "#EF4444",
+    600: "#DC2626",
+    700: "#B91C1C",
+    800: "#991B1B",
+    900: "#7F1D1D",
   },
-  
+
   // Background colors
   background: {
-    primary: '#FFFFFF',
-    secondary: '#F5F5F5',
-    tertiary: '#FAFAFA',
-    overlay: 'rgba(0, 0, 0, 0.5)',
+    primary: "#FFFFFF",
+    secondary: "#F5F5F5",
+    tertiary: "#FAFAFA",
+    overlay: "rgba(0, 0, 0, 0.5)",
   },
-  
+
   // Text colors
   text: {
-    primary: '#171717',
-    secondary: '#525252',
-    tertiary: '#737373',
-    inverse: '#FFFFFF',
-    disabled: '#A3A3A3',
+    primary: "#171717",
+    secondary: "#525252",
+    tertiary: "#737373",
+    inverse: "#FFFFFF",
+    disabled: "#A3A3A3",
   },
-  
+
   // Border colors
   border: {
-    primary: '#E5E5E5',
-    secondary: '#D4D4D4',
-    focus: '#007AFF',
-    error: '#EF4444',
+    primary: "#E5E5E5",
+    secondary: "#D4D4D4",
+    focus: "#007AFF",
+    error: "#EF4444",
   },
 };
 
 export const typography = {
   // Font families
   fontFamily: {
-    regular: 'System',
-    medium: 'System',
-    semibold: 'System',
-    bold: 'System',
-    mono: 'Courier New',
+    regular: "System",
+    medium: "System",
+    semibold: "System",
+    bold: "System",
+    mono: "Courier New",
   },
-  
+
   // Font sizes
   fontSize: {
     xs: 12,
@@ -129,27 +129,19 @@ export const typography = {
     base: 16,
     lg: 18,
     xl: 20,
-    '2xl': 24,
-    '3xl': 28,
-    '4xl': 32,
-    '5xl': 36,
-    '6xl': 48,
+    "2xl": 24,
+    "3xl": 28,
+    "4xl": 32,
+    "5xl": 36,
+    "6xl": 48,
   },
-  
-  // Line heights
-  lineHeight: {
-    tight: 1.2,
-    normal: 1.4,
-    relaxed: 1.6,
-    loose: 1.8,
-  },
-  
+
   // Font weights
   fontWeight: {
-    normal: '400' as const,
-    medium: '500' as const,
-    semibold: '600' as const,
-    bold: '700' as const,
+    normal: "400" as const,
+    medium: "500" as const,
+    semibold: "600" as const,
+    bold: "700" as const,
   },
 };
 
@@ -182,49 +174,49 @@ export const borderRadius = {
   md: 12,
   lg: 16,
   xl: 20,
-  '2xl': 24,
-  '3xl': 32,
+  "2xl": 24,
+  "3xl": 32,
   full: 9999,
 };
 
 export const shadows = {
   none: {
-    shadowColor: 'transparent',
+    shadowColor: "transparent",
     shadowOffset: { width: 0, height: 0 },
     shadowOpacity: 0,
     shadowRadius: 0,
     elevation: 0,
   },
   sm: {
-    shadowColor: '#000',
+    shadowColor: "#000",
     shadowOffset: { width: 0, height: 1 },
     shadowOpacity: 0.05,
     shadowRadius: 2,
     elevation: 1,
   },
   base: {
-    shadowColor: '#000',
+    shadowColor: "#000",
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.1,
     shadowRadius: 4,
     elevation: 2,
   },
   md: {
-    shadowColor: '#000',
+    shadowColor: "#000",
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.1,
     shadowRadius: 8,
     elevation: 4,
   },
   lg: {
-    shadowColor: '#000',
+    shadowColor: "#000",
     shadowOffset: { width: 0, height: 8 },
     shadowOpacity: 0.15,
     shadowRadius: 16,
     elevation: 8,
   },
   xl: {
-    shadowColor: '#000',
+    shadowColor: "#000",
     shadowOffset: { width: 0, height: 12 },
     shadowOpacity: 0.2,
     shadowRadius: 24,
@@ -238,27 +230,27 @@ export const layout = {
     paddingHorizontal: spacing[5], // 20px
     paddingVertical: spacing[6], // 24px
   },
-  
+
   // Container dimensions
   container: {
     maxWidth: 400,
     padding: spacing[5], // 20px
   },
-  
+
   // Header dimensions
   header: {
     height: 60,
     paddingTop: spacing[6], // 24px
     paddingHorizontal: spacing[5], // 20px
   },
-  
+
   // Tab bar dimensions
   tabBar: {
     height: 60,
     paddingTop: spacing[1], // 4px
     paddingBottom: spacing[1], // 4px
   },
-  
+
   // Button dimensions
   button: {
     height: {
@@ -272,14 +264,14 @@ export const layout = {
       lg: spacing[6], // 24px
     },
   },
-  
+
   // Input dimensions
   input: {
     height: 44,
     paddingHorizontal: spacing[4], // 16px
     paddingVertical: spacing[3], // 12px
   },
-  
+
   // Card dimensions
   card: {
     padding: spacing[5], // 20px
@@ -291,23 +283,23 @@ export const layout = {
 export const darkColors = {
   ...colors,
   background: {
-    primary: '#171717',
-    secondary: '#262626',
-    tertiary: '#404040',
-    overlay: 'rgba(0, 0, 0, 0.7)',
+    primary: "#171717",
+    secondary: "#262626",
+    tertiary: "#404040",
+    overlay: "rgba(0, 0, 0, 0.7)",
   },
   text: {
-    primary: '#FFFFFF',
-    secondary: '#D4D4D4',
-    tertiary: '#A3A3A3',
-    inverse: '#171717',
-    disabled: '#737373',
+    primary: "#FFFFFF",
+    secondary: "#D4D4D4",
+    tertiary: "#A3A3A3",
+    inverse: "#171717",
+    disabled: "#737373",
   },
   border: {
-    primary: '#404040',
-    secondary: '#525252',
-    focus: '#007AFF',
-    error: '#EF4444',
+    primary: "#404040",
+    secondary: "#525252",
+    focus: "#007AFF",
+    error: "#EF4444",
   },
 };
 

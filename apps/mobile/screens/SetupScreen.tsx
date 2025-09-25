@@ -193,7 +193,6 @@ const styles = StyleSheet.create({
     fontSize: 16,
     color: '#666',
     textAlign: 'center',
-    lineHeight: 24,
   },
   warningBox: {
     backgroundColor: '#FFF3CD',
@@ -215,7 +214,6 @@ const styles = StyleSheet.create({
   warningItem: {
     fontSize: 14,
     color: '#856404',
-    lineHeight: 20,
   },
   mnemonicSection: {
     marginBottom: 30,
@@ -294,7 +292,6 @@ const styles = StyleSheet.create({
   instructionItem: {
     fontSize: 14,
     color: '#1976D2',
-    lineHeight: 20,
   },
   actions: {
     gap: 15,
@@ -331,6 +328,5 @@ const styles = StyleSheet.create({
     fontSize: 12,
     color: '#666',
     textAlign: 'center',
-    lineHeight: 18,
   },
 });

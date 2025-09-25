@@ -426,6 +426,5 @@ const styles = StyleSheet.create({
   warningText: {
     fontSize: 12,
     color: '#2E7D32',
-    lineHeight: 18,
   },
 });
