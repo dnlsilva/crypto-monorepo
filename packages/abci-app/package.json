@@ -1,0 +1,27 @@
+{
+  "name": "@crypto-monorepo/abci-app",
+  "version": "1.0.0",
+  "description": "ABCI application for the custom blockchain using Tendermint consensus",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist",
+    "lint": "echo 'TODO: Implement linting for ABCI app'",
+    "test": "echo 'TODO: Implement ABCI app tests including state transitions and consensus'"
+  },
+  "dependencies": {
+    "@crypto-monorepo/shared": "workspace:*",
+    "level": "^8.0.0",
+    "crypto": "^1.0.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^18.0.0"
+  }
+}

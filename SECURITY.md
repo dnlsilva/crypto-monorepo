@@ -313,6 +313,3 @@ We support security research conducted in good faith and will not pursue legal a
 ---
 
 **Thank you for helping us keep the crypto monorepo secure!**
-
-Last updated: [Date]
-Version: 1.0

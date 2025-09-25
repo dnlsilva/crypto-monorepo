@@ -1,0 +1,49 @@
+{
+  "name": "@crypto-monorepo/mobile",
+  "version": "1.0.0",
+  "description": "Unified mobile and web app for the crypto monorepo using React Native and Expo",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios", 
+    "web": "expo start --web",
+    "build": "expo build",
+    "build:web": "expo build:web",
+    "build:android": "expo build:android",
+    "build:ios": "expo build:ios",
+    "dev": "expo start --dev-client",
+    "lint": "echo 'TODO: Implement linting for mobile app'",
+    "test": "echo 'TODO: Implement mobile app tests including UI and integration tests'",
+    "clean": "rm -rf .expo node_modules"
+  },
+  "dependencies": {
+    "@crypto-monorepo/shared": "workspace:*",
+    "@crypto-monorepo/sdk": "workspace:*",
+    "expo": "~49.0.0",
+    "expo-status-bar": "~1.6.0",
+    "expo-camera": "~13.4.0",
+    "expo-barcode-scanner": "~12.5.0",
+    "expo-secure-store": "~12.3.0",
+    "expo-crypto": "~12.4.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-native": "0.72.0",
+    "react-native-web": "~0.19.0",
+    "react-navigation": "^6.0.0",
+    "@react-navigation/native": "^6.1.0",
+    "@react-navigation/stack": "^6.3.0",
+    "@react-navigation/bottom-tabs": "^6.5.0",
+    "react-native-qrcode-svg": "^6.2.0",
+    "react-native-svg": "13.9.0",
+    "bip39": "^3.1.0",
+    "ethers": "^6.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@types/react": "~18.2.0",
+    "@types/react-native": "~0.72.0",
+    "typescript": "^5.0.0"
+  },
+  "private": true
+}

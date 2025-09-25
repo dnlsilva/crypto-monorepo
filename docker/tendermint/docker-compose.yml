@@ -1,0 +1,159 @@
+# Docker Compose Development Template for Tendermint + ABCI App
+#
+# This template provides a development environment for running:
+# - Tendermint Core consensus engine
+# - Custom ABCI application
+# - Development database storage
+#
+# IMPORTANT: This is a development template only.
+# Do NOT use this configuration for production deployments.
+
+version: '3.8'
+
+services:
+  # ABCI Application Service
+  abci-app:
+    build:
+      context: ../../packages/abci-app
+      dockerfile: Dockerfile
+    container_name: crypto-abci-app
+    environment:
+      - NODE_ENV=development
+      - ABCI_HOST=0.0.0.0
+      - ABCI_PORT=26658
+      - DB_PATH=/app/data/leveldb
+      - LOG_LEVEL=debug
+    ports:
+      - "26658:26658"  # ABCI port
+    volumes:
+      # Mount source code for development (hot reload)
+      - ../../packages/abci-app/src:/app/src:ro
+      # Persistent storage for blockchain data
+      - abci_data:/app/data
+    networks:
+      - blockchain
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "nc", "-z", "localhost", "26658"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+
+  # Tendermint Core Service
+  tendermint:
+    image: tendermint/tendermint:v0.37.2
+    container_name: crypto-tendermint
+    environment:
+      - TMHOME=/tendermint
+    ports:
+      - "26656:26656"  # P2P port
+      - "26657:26657"  # RPC port
+      - "26660:26660"  # Prometheus metrics
+    volumes:
+      # Configuration and data persistence
+      - tendermint_data:/tendermint
+      # Mount genesis and config templates (to be created)
+      - ./config:/tendermint/config:ro
+    networks:
+      - blockchain
+    depends_on:
+      abci-app:
+        condition: service_healthy
+    restart: unless-stopped
+    command: >
+      sh -c "
+        # Initialize Tendermint if not already done
+        if [ ! -f /tendermint/config/genesis.json ]; then
+          echo 'Initializing Tendermint...'
+          tendermint init validator --home /tendermint
+          
+          # TODO: Copy custom genesis.json and config.toml from mounted volume
+          # cp /tendermint/config/genesis.json.template /tendermint/config/genesis.json
+          # cp /tendermint/config/config.toml.template /tendermint/config/config.toml
+        fi
+        
+        # Start Tendermint with ABCI app connection
+        tendermint node --home /tendermint --proxy_app=tcp://abci-app:26658
+      "
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:26657/health"]
+      interval: 15s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+  # Optional: Database Admin Interface (for development)
+  # Uncomment if you want to inspect the ABCI app's database
+  # db-admin:
+  #   image: adminer:latest
+  #   container_name: crypto-db-admin
+  #   ports:
+  #     - "8080:8080"
+  #   networks:
+  #     - blockchain
+  #   restart: unless-stopped
+
+# Named volumes for data persistence
+volumes:
+  tendermint_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ./data/tendermint
+  abci_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ./data/abci
+
+# Network for service communication
+networks:
+  blockchain:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.20.0.0/16
+
+# Development Notes:
+#
+# 1. First-time setup:
+#    - Run: docker-compose up --build
+#    - This will initialize Tendermint and create genesis files
+#    - Check logs: docker-compose logs -f
+#
+# 2. Stopping and restarting:
+#    - Stop: docker-compose down
+#    - Restart: docker-compose up
+#    - Reset data: docker-compose down -v (WARNING: deletes all blockchain data)
+#
+# 3. Accessing services:
+#    - Tendermint RPC: http://localhost:26657
+#    - ABCI app: tcp://localhost:26658
+#    - Health check: curl http://localhost:26657/health
+#
+# 4. Debugging:
+#    - View logs: docker-compose logs [service-name]
+#    - Execute commands: docker-compose exec [service-name] sh
+#    - Inspect volumes: docker volume inspect [volume-name]
+#
+# 5. Configuration:
+#    - Tendermint config: ./config/config.toml
+#    - Genesis file: ./config/genesis.json
+#    - ABCI app config: Environment variables
+#
+# 6. Production differences:
+#    - Use specific image tags (not 'latest')
+#    - Configure proper resource limits
+#    - Set up monitoring and logging
+#    - Use secrets management for keys
+#    - Configure TLS/SSL certificates
+#    - Set up backup strategies
+#
+# 7. Security warnings:
+#    - This setup is for DEVELOPMENT ONLY
+#    - Do NOT use default keys in production
+#    - Do NOT expose RPC ports publicly without authentication
+#    - Always use TLS in production environments
