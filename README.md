@@ -1,10 +1,8 @@
 # Crypto Monorepo
 
-A complete monorepo scaffold for building a custom blockchain with Tendermint consensus, ABCI application, relayer backend, and unified mobile/web applications.
+A complete monorepo for building a custom blockchain with Tendermint consensus, ABCI application, relayer backend, and unified mobile/web applications.
 
 ## ⚠️ Important Disclaimer
-
-**This is a development scaffold and specification template. It contains placeholder code and configurations that are NOT suitable for production use.**
 
 - **No functional blockchain logic** - Implementation required
 - **No private keys or secrets** - Generate your own securely
@@ -402,6 +400,3 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 - [ ] Cross-chain compatibility
 - [ ] Advanced mobile features
 
----
-
-**⚠️ Remember: This is a development scaffold. Implement proper security measures, conduct thorough testing, and ensure regulatory compliance before any production use.**
